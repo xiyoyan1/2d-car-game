@@ -189,7 +189,7 @@ Make sure the project folder is writable. The game can still run if it cannot wr
 - [ ] Add online leaderboard support
 - [ ] Add a power-up system
 
-## Contributing
+## Contributing 
 
 Contributions, bug reports and suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
